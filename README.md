@@ -143,12 +143,12 @@ Fill this in from `runs/*/results.json` after training. Do not copy numbers from
 
 | Model | Test set | Accuracy | F1 | AUC | AUC drop |
 |---|---|---|---|---|---|
-| EfficientNet-B0 + BiLSTM (proposed) | FaceForensics++ (test split) | | | | n/a |
-| | Celeb-DF v2 | | | | |
-| EfficientNet-B0 + LSTM | FaceForensics++ (test split) | | | | n/a |
-| | Celeb-DF v2 | | | | |
-| EfficientNet-B0 only | FaceForensics++ (test split) | | | | n/a |
-| | Celeb-DF v2 | | | | |
+| EfficientNet-B0 + BiLSTM (proposed) | FaceForensics++ (test split) | 0.6429 | 0.6667 | 0.5714 | -0.0670 |
+| | Celeb-DF v2 | 0.6300 | 0.7040 | 0.6384 | |
+| EfficientNet-B0 + LSTM | FaceForensics++ (test split) | 0.6429 | 0.6154 | 0.6531 | 0.0307 |
+| | Celeb-DF v2 | 0.5800 | 0.6769 | 0.6224 | |
+| EfficientNet-B0 only | FaceForensics++ (test split) | 0.7857 | 0.8000 | 0.6531 | 0.0863 |
+| | Celeb-DF v2 | 0.5300 | 0.6519 | 0.5668 | |
 
 *AUC drop = AUC on FaceForensics++ test split minus AUC on the unseen dataset.*
 
